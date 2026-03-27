@@ -1,16 +1,29 @@
-## Hi there 👋
+# Привет 👋, я Владимир
 
-<!--
-**Slanecznik/Slanecznik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚕 Сейчас работаю в такси в Польше  
+💻 Изучаю программирование (JavaScript / React)  
+🎯 Цель — перейти в IT и стать Frontend разработчиком  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Сейчас изучаю
+- HTML
+- CSS
+- JavaScript
+- React (начинаю)
+
+---
+
+## 🚀 Мой путь
+Раньше занимался бизнесом, сейчас полностью меняю сферу и иду в разработку.  
+Каждый день учусь и практикуюсь.
+
+---
+
+## 📈 Codewars
+[![codewars](https://www.codewars.com/users/Slanecznik/badges/large)](https://www.codewars.com/users/Slanecznik)
+
+---
+
+## 📫 Связь со мной
+- Пока в процессе 🙂
